@@ -1,5 +1,7 @@
 CS240 Final Project -- MiiBrawler.asm
 
+Please view the README.txt file instead of this for proper formatting.
+
 Custom-made MIPS Assembly language for MARS LE
 Based off of the move set for the Mii Brawler from Super Smash Bros. Ultimate
 

@@ -5,7 +5,7 @@ main:
 	taunt message
 	jab $t0, $zero, 3
 	jab $t0, $t0, 3
-	Jab $t0, $t0, 10
+	jab $t0, $t0, 10
 	smash $t1, $t0, 2
 	combo $t2, $t0, $t1
 	percent $t2

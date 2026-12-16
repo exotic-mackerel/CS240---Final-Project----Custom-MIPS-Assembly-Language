@@ -5,6 +5,8 @@ Based off of the move set for the Mii Brawler from Super Smash Bros. Ultimate
 
 Latest Build: MiiBrawler1
 
+All programs seen throughout all 3 modules are included in the repo.
+
 To run the project, take both MiiBrawler1.java and MiiBrawler1.jar files and place them into the "customlangs" folder. Assuming you are at the main MARS folder, customlangs can be found through the following path: mars/mips/instructions/customlangs.
 
 To inspect the project, open MiiBrawler1.java in a valid Java IDE. The one used for this project was IntelliJ. The .java file has automated tests. These tests can be ran with the command, "java -cp out;Mars.jar mars.mips.instructions.customlangs.MiiBrawler1"
